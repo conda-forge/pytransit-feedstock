@@ -45,7 +45,7 @@ requirements:
     - corner
     - celerite
     - pyrr
-    - meepmeep >=1.2.1
+    - meepmeep >=1.2.2
 
 test:
   imports:
