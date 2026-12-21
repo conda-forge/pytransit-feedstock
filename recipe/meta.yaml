@@ -1,5 +1,5 @@
 {% set name = "pytransit" %}
-{% set version = "2.13.0" %}
+{% set version = "2.13.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pytransit-{{ version }}.tar.gz
-  sha256: 652761304bc78880819aa44c309a6586d133cedf384e2042faab9f669c1c7b70
+  sha256: 0d2fc4b459a25dd4ccb4055285a646aca9adb790e9764682ccad05b16cca75de
 
 build:
   noarch: python
@@ -45,7 +45,7 @@ requirements:
     - corner
     - celerite
     - pyrr
-    - meepmeep >=1.2.1
+    - meepmeep >=1.2.2
 
 test:
   imports:
